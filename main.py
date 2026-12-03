@@ -12,7 +12,7 @@ for i in range(32):
  ST.append(S);JM.append(J)
  PM.append(6*r+(3 if 2<=f<=5 else 0));PK.append(6-abs(r-3)-abs(f-3));NM.append('abcdefgh'[f]+str(r+1))
 PR=PM[::-1];KR=PK[::-1]
-N=[0];TT={};BUD=20000
+N=[0];TT={};BUD=30000
 class O(Exception):pass
 def ap(B,t,s,g,c):
  m=2*t;e=2-m;A=list(B);k=(B[m+1]>>s)&1
@@ -44,7 +44,7 @@ def S(b,T):
   l=b&-b;v+=T[l.bit_length()-1];b^=l
  return v
 def ev(B,t):
- v=100*(B[0].bit_count()-B[2].bit_count())+250*(B[1].bit_count()-B[3].bit_count())+S(B[0],PM)+S(B[1],PK)-S(B[2],PR)-S(B[3],KR)
+ v=100*(B[0].bit_count()-B[2].bit_count())+175*(B[1].bit_count()-B[3].bit_count())+S(B[0],PM)+S(B[1],PK)-S(B[2],PR)-S(B[3],KR)
  return v if t==0 else -v
 def st(k,d,f,v,pa):
  if len(TT)>99999:TT.clear()
